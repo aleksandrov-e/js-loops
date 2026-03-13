@@ -6,8 +6,8 @@ function film(input){
    let index = 3;
 
    for(let i=0;i < judgeCount;i++){
-       let judgeName = input[index];
-       index++;
+       let judgeName = input[index++];
+       
        let judgePoints = Number(input[index]);
        index++;
 
